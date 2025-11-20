@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ваби-Саби - Контакты</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Подключение API Яндекс.Карт -->
+    <script src="https://api-maps.yandex.ru/2.1/?apikey=90d55c60-63d4-4399-a6d2-f4df46aef76c&lang=ru_RU" type="text/javascript"></script>
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.png" alt="Логотип Ваби-Саби"> 
+            </a>
+            <nav class="nav">
+                <a href="index.html">Главная</a>
+                <a href="product.html">Меню</a>
+                <a href="contacts.html">Контакты</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Основное содержимое -->
+    <main class="main contacts-page">
+        <div class="container">
+            <div class="contacts-layout">
+                <!-- Левая колонка - контактная информация -->
+                <div class="contacts-info">
+                    <div class="contact-info">
+                        <h1>Наши контакты</h1>
+                        <p><strong>Адрес:</strong> г. Москва, ул. Тверская, д. 15</p>
+                        <p><strong>Телефон:</strong> +7 (495) 123-45-67</p>
+                        <p><strong>Email:</strong> info@wabi-sabi.ru</p>
+                        <p><strong>Время работы:</strong><br>
+                            Пн-Чт: 10:00 - 23:00<br>
+                            Пт-Сб: 10:00 - 00:00<br>
+                            Вс: 11:00 - 22:00
+                        </p>
+                        <p><strong>Социальные сети:</strong><br>
+                            Instagram: @wabi_sabi_rest<br>
+                            VK: vk.com/wabisabi
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Правая колонка - карта -->
+                <div class="contacts-map">
+                    <div class="map-section">
+                        <div class="map-container">
+                            <div id="map"></div>
+                        </div>
+                        <p class="map-description">Приходите к нам в гости! Мы находимся в самом центре Москвы, рядом со станцией метро "Тверская".</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Подключаем ТОЛЬКО contacts.js -->
+    <script src="contacts.js"></script>
+</body>
+</html>

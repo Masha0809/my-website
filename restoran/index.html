@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ваби-Саби - Главная</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Подключение API Яндекс.Карт -->
+    <script src="https://api-maps.yandex.ru/2.1/?apikey=90d55c60-63d4-4399-a6d2-f4df46aef76c&lang=ru_RU" type="text/javascript"></script>
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.png" alt="Логотип Ваби-Саби"> 
+            </a>
+            <nav class="nav">
+                <a href="index.html">Главная</a>
+                <a href="product.html">Меню</a>
+                <a href="contacts.html">Контакты</a>
+            </nav>
+            <!-- Блок пользователя и корзины -->
+            <div class="header-right">
+                <div class="user-info"></div>
+                <div class="cart-wrapper">
+                    <button id="cart-btn" class="btn">
+                        Корзина (<span id="cart-count">0</span>)
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Основное содержимое -->
+    <main class="main home-main">
+        <!-- Герой-секция -->
+        <section class="hero">
+            <div class="container">
+                <h1>Добро пожаловать в "Ваби-Саби"</h1>
+                <p>Мы готовим с любовью, подаем с душой.</p>
+                <a href="product.html" class="btn">Попробовать хиты</a>
+            </div>
+        </section>
+
+        <!-- Секция популярных блюд -->
+        <section class="popular-dishes">
+            <div class="container">
+                <h2>Наши популярные блюда</h2>
+                <div class="dishes-gallery">
+                    <img src="images/dish1.png" alt="Блюдо 1" class="dish">
+                    <img src="images/dish2.png" alt="Блюдо 2" class="dish">
+                    <img src="images/dish3.png" alt="Блюдо 3" class="dish">
+                    <img src="images/dish4.png" alt="Блюдо 4" class="dish">
+                    <img src="images/dish5.png" alt="Блюдо 5" class="dish">
+                    <img src="images/dish6.png" alt="Блюдо 6" class="dish">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Форма авторизации/регистрации -->
+    <div id="auth-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="auth-forms">
+                <!-- Форма входа -->
+                <form id="login-form" class="auth-form active">
+                    <h2>Вход в аккаунт</h2>
+                    <div class="form-group">
+                        <label for="login-email">Email:</label>
+                        <input type="email" id="login-email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="login-password">Пароль:</label>
+                        <input type="password" id="login-password" required>
+                    </div>
+                    <button type="submit" class="btn">Войти</button>
+                    <p class="auth-switch">Нет аккаунта? <a href="#" id="switch-to-register">Зарегистрироваться</a></p>
+                </form>
+
+                <!-- Форма регистрации -->
+                <form id="register-form" class="auth-form">
+                    <h2>Регистрация</h2>
+                    <div class="form-group">
+                        <label for="register-name">Имя:</label>
+                        <input type="text" id="register-name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="register-email">Email:</label>
+                        <input type="email" id="register-email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="register-password">Пароль:</label>
+                        <input type="password" id="register-password" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="register-confirm">Подтвердите пароль:</label>
+                        <input type="password" id="register-confirm" required>
+                    </div>
+                    <button type="submit" class="btn">Зарегистрироваться</button>
+                    <p class="auth-switch">Уже есть аккаунт? <a href="#" id="switch-to-login">Войти</a></p>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Форма покупки -->
+    <div id="order-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Оформление заказа</h2>
+            <form id="order-form">
+                <div class="form-group">
+                    <label for="order-name">Ваше имя:</label>
+                    <input type="text" id="order-name" required>
+                </div>
+                <div class="form-group">
+                    <label for="order-phone">Телефон:</label>
+                    <input type="tel" id="order-phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="order-address">Адрес доставки:</label>
+                    <textarea id="order-address" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="order-time">Время доставки:</label>
+                    <input type="time" id="order-time" required>
+                </div>
+                <div class="order-summary">
+                    <h3>Ваш заказ:</h3>
+                    <div id="order-items"></div>
+                    <div class="order-total">
+                        <strong>Итого: <span id="order-total-price">0</span> руб.</strong>
+                    </div>
+                </div>
+                <button type="submit" class="btn">Подтвердить заказ</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Подвал сайта -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Ресторан "Ваби-Саби". Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

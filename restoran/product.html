@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ваби-Саби - Меню</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.png" alt="Логотип Ваби-Саби">
+            </a>
+            <nav class="nav">
+                <a href="index.html">Главная</a>
+                <a href="product.html">Меню</a>
+                <a href="contacts.html">Контакты</a>
+		<button id="cart-btn" class="btn">
+                        Корзина (<span id="cart-count">0</span>)
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Основное содержимое страницы -->
+    <main class="main product-page">
+        <div class="container">
+            <div class="products-grid">
+                
+
+                <!-- Запеченные суши с лососем -->
+                <div class="product-item">
+                    <div class="product-image-container">
+                        <img src="images/losos.png" alt="Запеченные суши с лососем" class="product-image">
+                        <div class="product-overlay">
+                            <button class="view-details-btn" data-product="1">Подробнее</button>
+                        </div>
+                    </div>
+                    <div class="product-preview-info">
+                        <h3>Запеченные суши с лососем</h3>
+                        <p class="product-price">299 ₽</p>
+                    </div>
+                    
+                    <div class="product-details" id="product-details-1">
+                        <div class="details-content">
+                            <span class="close-details">&times;</span>
+                            <h2>Запеченные суши с лососем</h2>
+                            <p class="description">Суши с лососем под запеченной шапочкой из соуса Яки.</p>
+                            <h3>Состав:</h3>
+                            <ul class="composition">
+                                <li>Рис</li>
+                                <li>Нори</li>
+                                <li>Лосось</li>
+                                <li>Соус яки</li>
+                                <li>Соус унаги</li>
+                                <li>Кунжут</li>
+                            </ul>
+                            <p class="price">Цена: <strong>299 руб.</strong></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Филадельфия -->
+                <div class="product-item">
+                    <div class="product-image-container">
+                        <img src="images/fill.png" alt="Филадельфия" class="product-image">
+                        <div class="product-overlay">
+                            <button class="view-details-btn" data-product="2">Подробнее</button>
+                        </div>
+                    </div>
+                    <div class="product-preview-info">
+                        <h3>Филадельфия</h3>
+                        <p class="product-price">499 ₽</p>
+                    </div>
+                    
+                    <div class="product-details" id="product-details-2">
+                        <div class="details-content">
+                            <span class="close-details">&times;</span>
+                            <h2>Филадельфия</h2>
+                            <p class="description">Признанный король роллов! Лосось, сыр Филадельфия и огурец соединились в одноименной Филадельфии!</p>
+                            <h3>Состав:</h3>
+                            <ul class="composition">
+                                <li>Рис</li>
+                                <li>Нори</li>
+                                <li>Сыр сливочный</li>
+                                <li>Огурец</li>
+                                <li>Лосось</li>
+                            </ul>
+                            <p class="price">Цена: <strong>499 руб.</strong></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Маки с лососем -->
+                <div class="product-item">
+                    <div class="product-image-container">
+                        <img src="images/maki.png" alt="Маки с лососем" class="product-image">
+                        <div class="product-overlay">
+                            <button class="view-details-btn" data-product="3">Подробнее</button>
+                        </div>
+                    </div>
+                    <div class="product-preview-info">
+                        <h3>Маки с лососем</h3>
+                        <p class="product-price">359 ₽</p>
+                    </div>
+                    
+                    <div class="product-details" id="product-details-3">
+                        <div class="details-content">
+                            <span class="close-details">&times;</span>
+                            <h2>Маки с лососем</h2>
+                            <p class="description">Традиционный маки ролл с лососем.</p>
+                            <h3>Состав:</h3>
+                            <ul class="composition">
+                                <li>Рис</li>
+                                <li>Нори</li>
+                                <li>Лосось</li>
+                            </ul>
+                            <p class="price">Цена: <strong>359 руб.</strong></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Удон с креветками -->
+                <div class="product-item">
+                    <div class="product-image-container">
+                        <img src="images/udon.png" alt="Удон с креветками" class="product-image">
+                        <div class="product-overlay">
+                            <button class="view-details-btn" data-product="4">Подробнее</button>
+                        </div>
+                    </div>
+                    <div class="product-preview-info">
+                        <h3>Удон с креветками</h3>
+                        <p class="product-price">499 ₽</p>
+                    </div>
+                    
+                    <div class="product-details" id="product-details-4">
+                        <div class="details-content">
+                            <span class="close-details">&times;</span>
+                            <h2>Удон с креветками</h2>
+                            <p class="description">Ароматная лапша с креветками и овощами под фирменными соусами.</p>
+                            <h3>Состав:</h3>
+                            <ul class="composition">
+                                <li>Лапша удон</li>
+                                <li>Креветки</li>
+                                <li>Овощи</li>
+                                <li>Соус соевый</li>
+                                <li>Соус терияки</li>
+                                <li>Кунжут</li>
+                                <li>Масло подсолнечное</li>
+                            </ul>
+                            <p class="price">Цена: <strong>499 руб.</strong></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Нежный лосось -->
+                <div class="product-item">
+                    <div class="product-image-container">
+                        <img src="images/nlos.png" alt="Нежный лосось" class="product-image">
+                        <div class="product-overlay">
+                            <button class="view-details-btn" data-product="5">Подробнее</button>
+                        </div>
+                    </div>
+                    <div class="product-preview-info">
+                        <h3>Нежный лосось</h3>
+                        <p class="product-price">499 ₽</p>
+                    </div>
+                    
+                    <div class="product-details" id="product-details-5">
+                        <div class="details-content">
+                            <span class="close-details">&times;</span>
+                            <h2>Нежный лосось</h2>
+                            <p class="description">Сливочная пицца с лососем и томатами под морареллой и фирменным соусом.</p>
+                            <h3>Состав:</h3>
+                            <ul class="composition">
+                                <li>Тесто</li>
+                                <li>Соус сливочный</li>
+                                <li>Сыр моцарелла</li>
+                                <li>Лосось</li>
+                                <li>Помидоры резаные</li>
+                                <li>Каперсы</li>
+                            </ul>
+                            <p class="price">Цена: <strong>499 руб.</strong></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Мидии запеченные -->
+                <div class="product-item">
+                    <div class="product-image-container">
+                        <img src="images/mid.png" alt="Мидии запеченные в фирменном соусе" class="product-image">
+                        <div class="product-overlay">
+                            <button class="view-details-btn" data-product="6">Подробнее</button>
+                        </div>
+                    </div>
+                    <div class="product-preview-info">
+                        <h3>Мидии запеченные</h3>
+                        <p class="product-price">499 ₽</p>
+                    </div>
+                    
+                    <div class="product-details" id="product-details-6">
+                        <div class="details-content">
+                            <span class="close-details">&times;</span>
+                            <h2>Мидии запеченные в фирменном соусе</h2>
+                            <p class="description">Мидии под фирменным соусом это просто восхитительная горячая закуска с нежным сырным вкусом.</p>
+                            <h3>Состав:</h3>
+                            <ul class="composition">
+                                <li>Мидии вареные</li>
+                                <li>Соус сливочно-сырный</li>
+                                <li>Чеснок</li>
+                            </ul>
+                            <p class="price">Цена: <strong>499 руб.</strong></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Суши с икрой -->
+                <div class="product-item">
+                    <div class="product-image-container">
+                        <img src="images/ikura.png" alt="Суши с икрой" class="product-image">
+                        <div class="product-overlay">
+                            <button class="view-details-btn" data-product="7">Подробнее</button>
+                        </div>
+                    </div>
+                    <div class="product-preview-info">
+                        <h3>Суши с икрой 2 шт</h3>
+                        <p class="product-price">269 ₽</p>
+                    </div>
+                    
+                    <div class="product-details" id="product-details-7">
+                        <div class="details-content">
+                            <span class="close-details">&times;</span>
+                            <h2>Суши с икрой 2 шт</h2>
+                            <p class="description">Традиционные суши с икрой.</p>
+                            <h3>Состав:</h3>
+                            <ul class="composition">
+                                <li>Рис</li>
+                                <li>Нори</li>
+                                <li>Икра масаго</li>
+                                <li>Соус спайси</li>
+                            </ul>
+                            <p class="price">Цена: <strong>269 руб.</strong></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Суши острые с крабом -->
+                <div class="product-item">
+                    <div class="product-image-container">
+                        <img src="images/crab.png" alt="Суши острые с крабом" class="product-image">
+                        <div class="product-overlay">
+                            <button class="view-details-btn" data-product="8">Подробнее</button>
+                        </div>
+                    </div>
+                    <div class="product-preview-info">
+                        <h3>Суши острые с крабом 2 шт</h3>
+                        <p class="product-price">269 ₽</p>
+                    </div>
+                    
+                    <div class="product-details" id="product-details-8">
+                        <div class="details-content">
+                            <span class="close-details">&times;</span>
+                            <h2>Суши острые с крабом 2 шт</h2>
+                            <p class="description">Суши со снежным крабом под пикантным соусом.</p>
+                            <h3>Состав:</h3>
+                            <ul class="composition">
+                                <li>Рис</li>
+                                <li>Нори</li>
+                                <li>Снежный краб</li>
+                                <li>Майонез</li>
+                                <li>Соус спайси</li>
+                            </ul>
+                            <p class="price">Цена: <strong>269 руб.</strong></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Запеченные суши с креветкой -->
+                <div class="product-item">
+                    <div class="product-image-container">
+                        <img src="images/shrimp_sushi.png" alt="Запеченные суши с креветкой" class="product-image">
+                        <div class="product-overlay">
+                            <button class="view-details-btn" data-product="9">Подробнее</button>
+                        </div>
+                    </div>
+                    <div class="product-preview-info">
+                        <h3>Запеченные суши с креветкой 2 шт</h3>
+                        <p class="product-price">289 ₽</p>
+                    </div>
+                    
+                    <div class="product-details" id="product-details-9">
+                        <div class="details-content">
+                            <span class="close-details">&times;</span>
+                            <h2>Запеченные суши с креветкой 2 шт</h2>
+                            <p class="description">Суши с креветкой под запеченной шапочкой из соуса Яки.</p>
+                            <h3>Состав:</h3>
+                            <ul class="composition">
+                                <li>Рис</li>
+                                <li>Нори</li>
+                                <li>Креветка</li>
+                                <li>Соус яки</li>
+                                <li>Соус унаги</li>
+                                <li>Кунжут</li>
+                            </ul>
+                            <p class="price">Цена: <strong>289 руб.</strong></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Креветки в темпуре -->
+                <div class="product-item">
+                    <div class="product-image-container">
+                        <img src="images/tempura.png" alt="Креветки в темпуре" class="product-image">
+                        <div class="product-overlay">
+                            <button class="view-details-btn" data-product="10">Подробнее</button>
+                        </div>
+                    </div>
+                    <div class="product-preview-info">
+                        <h3>Креветки в темпуре 7 шт</h3>
+                        <p class="product-price">499 ₽</p>
+                    </div>
+                    
+                    <div class="product-details" id="product-details-10">
+                        <div class="details-content">
+                            <span class="close-details">&times;</span>
+                            <h2>Креветки в темпуре 7 шт</h2>
+                            <p class="description">Креветки в темпуре-горячая закуска к любому поводу</p>
+                            <h3>Состав:</h3>
+                            <ul class="composition">
+                                <li>Креветка</li>
+                                <li>Кляр</li>
+                                <li>Сухари панировочные</li>
+                            </ul>
+                            <p class="price">Цена: <strong>499 руб.</strong></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Поке с креветками -->
+                <div class="product-item">
+                    <div class="product-image-container">
+                        <div class="new-badge">NEW</div>
+                        <img src="images/poke_shrimp.png" alt="Поке с креветками" class="product-image">
+                        <div class="product-overlay">
+                            <button class="view-details-btn" data-product="11">Подробнее</button>
+                        </div>
+                    </div>
+                    <div class="product-preview-info">
+                        <h3>Поке с креветками</h3>
+                        <p class="product-price">529 ₽</p>
+                    </div>
+                    
+                    <div class="product-details" id="product-details-11">
+                        <div class="details-content">
+                            <span class="close-details">&times;</span>
+                            <h2>Поке с креветками</h2>
+                            <p class="description">Для любителей морепродуктов наше фирменное поке с креветкой. Сочно! Сытно! Ну очень вкусно!</p>
+                            <h3>Состав:</h3>
+                            <ul class="composition">
+                                <li>Рис</li>
+                                <li>Креветка</li>
+                                <li>Огурец</li>
+                                <li>Икра масаго</li>
+                                <li>Чука</li>
+                                <li>Соус ореховый</li>
+                                <li>Соус унаги</li>
+                                <li>Кунжут</li>
+                            </ul>
+                            <p class="price">Цена: <strong>529 руб.</strong></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Поке с тунцом -->
+                <div class="product-item">
+                    <div class="product-image-container">
+                        <div class="new-badge">NEW</div>
+                        <img src="images/poke_tuna.png" alt="Поке с тунцом" class="product-image">
+                        <div class="product-overlay">
+                            <button class="view-details-btn" data-product="12">Подробнее</button>
+                        </div>
+                    </div>
+                    <div class="product-preview-info">
+                        <h3>Поке с тунцом</h3>
+                        <p class="product-price">519 ₽</p>
+                    </div>
+                    
+                    <div class="product-details" id="product-details-12">
+                        <div class="details-content">
+                            <span class="close-details">&times;</span>
+                            <h2>Поке с тунцом</h2>
+                            <p class="description">Гавайское поке с начинкой из свежего тунца.</p>
+                            <h3>Состав:</h3>
+                            <ul class="composition">
+                                <li>Рис</li>
+                                <li>Тунец</li>
+                                <li>Огурец</li>
+                                <li>Икра масаго</li>
+                                <li>Чука</li>
+                                <li>Соус ореховый</li>
+                                <li>Соус унаги</li>
+                                <li>Кунжут</li>
+                            </ul>
+                            <p class="price">Цена: <strong>519 руб.</strong></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Поке с лососем -->
+                <div class="product-item">
+                    <div class="product-image-container">
+                        <div class="new-badge">NEW</div>
+                        <img src="images/poke_salmon.png" alt="Поке с лососем" class="product-image">
+                        <div class="product-overlay">
+                            <button class="view-details-btn" data-product="13">Подробнее</button>
+                        </div>
+                    </div>
+                    <div class="product-preview-info">
+                        <h3>Поке с лососем</h3>
+                        <p class="product-price">549 ₽</p>
+                    </div>
+                    
+                    <div class="product-details" id="product-details-13">
+                        <div class="details-content">
+                            <span class="close-details">&times;</span>
+                            <h2>Поке с лососем</h2>
+                            <p class="description">Сытное блюдо с основой из риса, огурца и особых соусов. Выбери свою начинку!</p>
+                            <h3>Состав:</h3>
+                            <ul class="composition">
+                                <li>Рис</li>
+                                <li>Лосось</li>
+                                <li>Огурец</li>
+                                <li>Икра масаго</li>
+                                <li>Чука</li>
+                                <li>Соус ореховый</li>
+                                <li>Соус унаги</li>
+                                <li>Кунжут</li>
+                            </ul>
+                            <p class="price">Цена: <strong>549 руб.</strong></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Рис с креветками -->
+                <div class="product-item">
+                    <div class="product-image-container">
+                        <img src="images/rice_shrimp.png" alt="Рис с креветками" class="product-image">
+                        <div class="product-overlay">
+                            <button class="view-details-btn" data-product="14">Подробнее</button>
+                        </div>
+                    </div>
+                    <div class="product-preview-info">
+                        <h3>Рис с креветками</h3>
+                        <p class="product-price">489 ₽</p>
+                    </div>
+                    
+                    <div class="product-details" id="product-details-14">
+                        <div class="details-content">
+                            <span class="close-details">&times;</span>
+                            <h2>Рис с креветками</h2>
+                            <p class="description">Рис с креветками и овощами под фирменными соусами.</p>
+                            <h3>Состав:</h3>
+                            <ul class="composition">
+                                <li>Рис</li>
+                                <li>Креветки</li>
+                                <li>Овощи</li>
+                                <li>Соус соевый</li>
+                                <li>Соус терияки</li>
+                                <li>Кунжут</li>
+                                <li>Масло подсолнечное</li>
+                            </ul>
+                            <p class="price">Цена: <strong>489 руб.</strong></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Карбонара -->
+                <div class="product-item">
+                    <div class="product-image-container">
+                        <img src="images/carbonara.png" alt="Карбонара" class="product-image">
+                        <div class="product-overlay">
+                            <button class="view-details-btn" data-product="15">Подробнее</button>
+                        </div>
+                    </div>
+                    <div class="product-preview-info">
+                        <h3>Карбонара</h3>
+                        <p class="product-price">719 ₽</p>
+                    </div>
+                    
+                    <div class="product-details" id="product-details-15">
+                        <div class="details-content">
+                            <span class="close-details">&times;</span>
+                            <h2>Карбонара</h2>
+                            <p class="description">Сытная сливочная пицца с беконом и ветчиной</p>
+                            <h3>Состав:</h3>
+                            <ul class="composition">
+                                <li>Тесто</li>
+                                <li>Соус сливочный</li>
+                                <li>Сыр моцарелла</li>
+                                <li>Сыр пармезан</li>
+                                <li>Ветчина</li>
+                                <li>Бекон</li>
+                                <li>Чеснок сушеный</li>
+                            </ul>
+                            <p class="price">Цена: <strong>719 руб.</strong></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Калифорния в икре -->
+                <div class="product-item">
+                    <div class="product-image-container">
+                        <img src="images/california.png" alt="Калифорния в икре" class="product-image">
+                        <div class="product-overlay">
+                            <button class="view-details-btn" data-product="16">Подробнее</button>
+                        </div>
+                    </div>
+                    <div class="product-preview-info">
+                        <h3>Калифорния в икре</h3>
+                        <p class="product-price">449 ₽</p>
+                    </div>
+                    
+                    <div class="product-details" id="product-details-16">
+                        <div class="details-content">
+                            <span class="close-details">&times;</span>
+                            <h2>Калифорния в икре</h2>
+                            <p class="description">Классическое трио: икра масаго, снежный краб и огурец.</p>
+                            <h3>Состав:</h3>
+                            <ul class="composition">
+                                <li>Рис</li>
+                                <li>Нори</li>
+                                <li>Икра масаго</li>
+                                <li>Снежный краб</li>
+                                <li>Огурец</li>
+                            </ul>
+                            <p class="price">Цена: <strong>449 руб.</strong></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Сет Классик -->
+                <div class="product-item">
+                    <div class="product-image-container">
+                        <img src="images/classic_set.png" alt="Сет Классик" class="product-image">
+                        <div class="product-overlay">
+                            <button class="view-details-btn" data-product="17">Подробнее</button>
+                        </div>
+                    </div>
+                    <div class="product-preview-info">
+                        <h3>Сет Классик</h3>
+                        <p class="product-price">899 ₽</p>
+                        <button class="btn add-to-cart-btn">Добавить в корзину</button>
+                    </div>
+                    
+                    <div class="product-details" id="product-details-17">
+                        <div class="details-content">
+                            <span class="close-details">&times;</span>
+                            <h2>Сет Классик</h2>
+                            <p class="description">Две легенды объединились для победы над голодом!</p>
+                            <h3>Состав:</h3>
+                            <ul class="composition">
+                                <li>Калифорния в икре</li>
+                                <li>Филадельфия</li>
+                            </ul>
+                            <p class="price">Цена: <strong>899 руб.</strong></p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+	<!-- Подвал сайта -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Ресторан "Ваби-Саби". Все права защищены.</p>
+        </div>
+    </footer>
+
+
+   <script src="app.js"></script>
+        
+
+</body>
+</html> 
